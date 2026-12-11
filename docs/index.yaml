@@ -2,6 +2,28 @@ apiVersion: v1
 entries:
   questdb:
   - apiVersion: v2
+    appVersion: 10.3.0
+    created: "2026-12-11T14:54:05.780340667Z"
+    description: Run QuestDB on Kubernetes via Helm
+    digest: 61b7c95e7c44d1f71265e26bfce70573bbfbe7d4060c4234920503a30c091d98
+    home: https://questdb.com
+    icon: https://questdb.com/img/favicon.png
+    keywords:
+    - questdb
+    - database
+    - timeseries
+    - sql
+    maintainers:
+    - email: containers@questdb.com
+      name: QuestDB Team
+    name: questdb
+    sources:
+    - https://github.com/questdb/questdb-kubernetes/
+    type: application
+    urls:
+    - https://helm.questdb.io/questdb-1.0.29.tgz
+    version: 1.0.29
+  - apiVersion: v2
     appVersion: 10.1.0
     created: "2026-10-22T12:26:42.766472551Z"
     description: Run QuestDB on Kubernetes via Helm
@@ -2121,4 +2143,4 @@ entries:
     urls:
     - https://questdb.github.io/questdb-kubernetes/questdb-0.2.1.tgz
     version: 0.2.1
-generated: "2026-10-22T12:26:42.765880246Z"
+generated: "2026-12-11T14:54:05.779533063Z"
